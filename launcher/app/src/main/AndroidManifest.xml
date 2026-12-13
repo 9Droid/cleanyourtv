@@ -84,6 +84,7 @@
 
         <activity
             android:name=".MainActivity"
+            android:directBootAware="${directBootHome}"
             android:exported="true"
             android:launchMode="singleTask"
             android:stateNotNeeded="true"
